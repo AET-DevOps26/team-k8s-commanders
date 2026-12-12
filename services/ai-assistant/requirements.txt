@@ -1,7 +1,7 @@
 # == FastAPI requirements ==
 fastapi==0.139.2
 uvicorn==0.51.0
-python-dotenv==1.2.2
+python-dotenv==1.2.4
 pydantic==2.13.4
 
 # == LLM Client ==
